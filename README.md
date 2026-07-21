@@ -4,7 +4,7 @@
 
 ## Business Problem
 
-A mobile payments fraud team receives more flagged transactions than analysts can manually review each day. Existing rule-based systems generate high volumes of low-quality alerts. This project builds a supervised machine learning model that scores each transaction by fraud risk and prioritises the analyst review queue — concentrating effort on the highest-risk cases while quantifying the operational cost of false positives.
+A mobile payments fraud team receives more flagged transactions than analysts can manually review each day. Existing rule-based systems generate high volumes of low-quality alerts. This project builds a supervised machine learning model that scores each transaction by fraud risk and prioritises the analyst review queue concentrating effort on the highest-risk cases while quantifying the operational cost of false positives.
 
 ## Project Status
 
