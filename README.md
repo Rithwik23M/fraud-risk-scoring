@@ -21,7 +21,7 @@ A mobile payments fraud team receives more flagged transactions than analysts ca
 ## Skills Demonstrated
 
 - Python (pandas, scikit-learn, SHAP, imbalanced-learn)
-- SQL (SQLite — schema design, transformations, analytical queries)
+- SQL (SQLite - schema design, transformations, analytical queries)
 - Machine learning (classification, class imbalance handling, model evaluation)
 - Explainability (SHAP feature importance)
 - Business Intelligence (Power BI dashboard)
@@ -32,10 +32,10 @@ A mobile payments fraud team receives more flagged transactions than analysts ca
 ## Dataset
 
 - **Source:** PaySim synthetic mobile money transaction dataset
-- **Origin:** Kaggle — publicly available, no personal data
+- **Origin:** Kaggle - publicly available, no personal data
 - **Licence:** Open for research and portfolio use
 - **Size:** Approximately 6.3 million transactions
-- **Fraud rate:** Under 0.2% — severe class imbalance handled deliberately
+- **Fraud rate:** Under 0.2% - severe class imbalance handled deliberately
 
 See `data/README.md` for full dataset documentation.
 
@@ -74,7 +74,7 @@ See `docs/architecture.md` for full setup and run instructions.
 
 ## Limitations
 
-- Built on synthetic data — not validated against real fraud patterns
+- Built on synthetic data - not validated against real fraud patterns
 - Not suitable for production use without independent review
 - Model performance metrics apply to this dataset only
 - Regulatory compliance has not been assessed
