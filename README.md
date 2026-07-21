@@ -1,3 +1,5 @@
+<<<<<<< HEAD
+=======
 # Fraud Risk Scoring & Alert Prioritisation Platform
 
 > Independent portfolio project - simulated business environment using the PaySim synthetic dataset.
@@ -82,3 +84,4 @@ See `docs/architecture.md` for full setup and run instructions.
 ## Licence
 
 MIT — see [LICENSE](LICENSE)
+>>>>>>> 61eff3c5c276bf6f26b794f3c7a8b075b3ea6af8
