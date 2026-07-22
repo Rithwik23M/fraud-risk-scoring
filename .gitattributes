@@ -1,0 +1,8 @@
+# Normalise line endings to LF on commit
+* text=auto eol=lf
+
+# Force binary files to not be modified
+*.png binary
+*.pkl binary
+*.parquet binary
+*.db binary
