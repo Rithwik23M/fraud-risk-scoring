@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-=======
 # Fraud Risk Scoring & Alert Prioritisation Platform
 
 > Independent portfolio project - simulated business environment using the PaySim synthetic dataset.
